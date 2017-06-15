@@ -1,0 +1,1 @@
+关于es6和es2015的关系，请看阮一峰的[ECMAScript6入门](http://es6.ruanyifeng.com/#docs/intro#ES6-与-ECMAScript-2015-的关系)中关于该问题的描述。个人认为es6和html5的命名性质一样，只是一种标准的名称。
