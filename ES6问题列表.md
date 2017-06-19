@@ -1,2 +1,11 @@
 * 关于es6和es2015的关系，请看阮一峰的[ECMAScript6入门](http://es6.ruanyifeng.com/#docs/intro#ES6-与-ECMAScript-2015-的关系)中关于该问题的描述。个人认为es6和html5的命名性质一样，只是一种标准的名称。而这种标准也在不断的升级中。
 * [关于es6中的几个特性介绍](https://webapplog.com/es6/)
+* js的function内有一个特殊的变量arguments，它很像数组，但是不是数组，可以通过如下方法来验证。
+```javascript
+function test(){
+    console.log(JSON.stringify(arguments));
+}
+test(1, 2, 3); //{"0":1,"1":2,"2":3}
+console.log(JSON.stringify([1, 2, 3])); //"[1,2,3]"
+```
+可以发现arguments对象只是一个含有length熟悉的Object。
