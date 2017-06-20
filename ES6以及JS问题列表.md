@@ -9,3 +9,4 @@ test(1, 2, 3); //{"0":1,"1":2,"2":3}
 console.log(JSON.stringify([1, 2, 3])); //"[1,2,3]"
 ```
 可以发现arguments对象只是一个含有length属性的Object。
+* [js处理Cookie的库](https://github.com/madmurphy/cookies.js)，也可以查看[flash如何获取cookies的处理方法](https://stackoverflow.com/questions/109580/how-do-i-access-cookies-within-flash)。
