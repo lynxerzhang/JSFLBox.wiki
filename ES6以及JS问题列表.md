@@ -10,3 +10,4 @@ console.log(JSON.stringify([1, 2, 3])); //"[1,2,3]"
 ```
 * [js处理Cookie的库](https://github.com/madmurphy/cookies.js)，也可以查看[flash如何获取cookies的处理方法](https://stackoverflow.com/questions/109580/how-do-i-access-cookies-within-flash)。
 * [帧的研究](https://aerotwist.com/blog/the-anatomy-of-a-frame/)。
+* [侦测dom ready事件](https://stackoverflow.com/questions/1795089/how-can-i-detect-dom-ready-and-add-a-class-without-jquery/1795167#1795167c)
