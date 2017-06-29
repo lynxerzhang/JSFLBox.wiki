@@ -13,3 +13,4 @@ console.log(JSON.stringify([1, 2, 3])); //"[1,2,3]"
 * [侦测dom ready事件](https://stackoverflow.com/questions/1795089/how-can-i-detect-dom-ready-and-add-a-class-without-jquery/1795167#1795167c)。
 * [domcontentloaded 和 load 事件的差异](https://stackoverflow.com/questions/2414750/difference-between-domcontentloaded-and-load-events)。
 * [script中的async和defer属性](https://stackoverflow.com/questions/10808109/script-tag-async-defer)。
+* [setTimeout(0) 和 setImmediate() 的区别](https://www.nczonline.net/blog/2011/09/19/script-yielding-with-setimmediate/)
