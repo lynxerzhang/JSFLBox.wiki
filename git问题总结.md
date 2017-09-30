@@ -1,1 +1,1 @@
-1.[git如何删除本地所有未提交的更改](https://www.v2ex.com/t/66718)， git clean -xdf
+1.[git如何删除本地所有未提交的更改](https://www.v2ex.com/t/66718)(git clean -xdf)
