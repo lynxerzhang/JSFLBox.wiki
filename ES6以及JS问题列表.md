@@ -15,3 +15,4 @@ console.log(JSON.stringify([1, 2, 3])); //"[1,2,3]"
 * [domcontentloaded 和 load 事件的差异](https://stackoverflow.com/questions/2414750/difference-between-domcontentloaded-and-load-events)。
 * [script中的async和defer属性](https://stackoverflow.com/questions/10808109/script-tag-async-defer)。
 * [setTimeout(0) 和 setImmediate() 的区别](https://www.nczonline.net/blog/2011/09/19/script-yielding-with-setimmediate/)
+* [在JQuery中指定元素是否显示](https://stackoverflow.com/questions/178325/how-do-i-check-if-an-element-is-hidden-in-jquery)
