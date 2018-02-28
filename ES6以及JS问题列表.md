@@ -16,3 +16,4 @@ console.log(JSON.stringify([1, 2, 3])); //"[1,2,3]"
 * [script中的async和defer属性](https://stackoverflow.com/questions/10808109/script-tag-async-defer)。
 * [setTimeout(0) 和 setImmediate() 的区别](https://www.nczonline.net/blog/2011/09/19/script-yielding-with-setimmediate/)
 * [在JQuery中判断指定元素是否显示](https://stackoverflow.com/questions/178325/how-do-i-check-if-an-element-is-hidden-in-jquery)
+* [js代码中的function前的感叹号是什么含义？](https://stackoverflow.com/questions/3755606/what-does-the-exclamation-mark-do-before-the-function/5654929#5654929)
